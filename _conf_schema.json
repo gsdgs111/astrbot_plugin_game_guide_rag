@@ -1,0 +1,42 @@
+{
+  "enabled_groups": {
+    "description": "启用游戏攻略助手的群号列表（字符串）",
+    "type": "list",
+    "default": []
+  },
+  "pack_dir": {
+    "description": "只读知识交付包目录路径（包含 kb_fact_guide.jsonl、kb_deep_analysis.jsonl、可选 .vec.npz 与 quote_lookup.sqlite）",
+    "type": "string",
+    "default": "./examples/sample_pack"
+  },
+  "vector_enable": {
+    "description": "是否启用语义向量混合检索（BM25 + Embedding RRF k=10；超时自动降级纯 BM25）",
+    "type": "bool",
+    "default": false
+  },
+  "embed_api_base": {
+    "description": "OpenAI 兼容 Embedding API Base URL（如 https://api.siliconflow.cn/v1）",
+    "type": "string",
+    "default": ""
+  },
+  "embed_api_key": {
+    "description": "Embedding API Key（留空则仅走纯本地 BM25）",
+    "type": "string",
+    "default": ""
+  },
+  "embed_model": {
+    "description": "Embedding 模型名（推荐 BAAI/bge-m3）",
+    "type": "string",
+    "default": "BAAI/bge-m3"
+  },
+  "fold_min_spoiler": {
+    "description": "群聊中自动打包成 QQ 合并转发折叠卡片的最低剧透等级（默认 2：S2+S3 均折叠）",
+    "type": "int",
+    "default": 2
+  },
+  "spoiler_unlock_ttl_days": {
+    "description": "老玩家发“已通关”后持久化解锁全剧透的有效天数（可随时发“关闭剧透”复位）",
+    "type": "int",
+    "default": 7
+  }
+}

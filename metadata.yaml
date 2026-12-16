@@ -1,0 +1,5 @@
+name: astrbot_plugin_game_guide_rag
+desc: 面向重度游戏玩家群（叙事/AVG/CRPG 与 P社大战略）的混合检索攻略助手插件：BM25 + 语义向量 RRF(k=10)、首尾重排、实体级防剧透门、QQ 合并转发折叠卡片、0-Token SQLite 查表与漏查日志。
+version: 3.0.0
+author: gsdgs111
+repo: "https://github.com/gsdgs111/astrbot_plugin_game_guide_rag"
